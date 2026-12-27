@@ -13,20 +13,26 @@ Windows, no estilo do Holyrics, feito para um operador sozinho conduzir o louvor
 - **Voz guia e troca de tom:** instrumental e voz separados, cada um com o seu volume. O tom muda na hora, sem mudar a velocidade.
 - **Plataforma inteligente:** monta o culto a partir de uma música, confere o tom e o andamento de cada passagem e sugere músicas
   que combinam, com o motivo de cada sugestão.
-- **Editor e Nova música:** ajuste a letra e os tempos, ou crie uma música do zero com os arquivos separados no Moises.
+- **Músicas emendadas:** a próxima entra enquanto a atual termina, sem cortar frase cantada, e todas tocam no mesmo volume.
+- **Mesa de instrumentos:** nas músicas com multitracks, volume e mudo por instrumento.
+- **Estúdio de música:** ajuste a letra e os tempos, ou crie uma música do zero com os arquivos separados no Moises. Salva sozinho.
+- **Biblioteca organizada:** pastas, favoritas, versões da mesma música juntas e busca por letra e tom.
 - **Bíblia** em tela própria, **imagens**, **vídeos**, **papel de parede** e **fundo musical**.
-- **Celular:** a letra no celular de quem canta e o controle remoto pela rede Wi-Fi, sem instalar nada.
+- **Celular:** a letra no celular de quem canta e o controle remoto pela rede Wi-Fi, sem instalar nada. O controle pede um código.
+- **Google Drive** opcional, para levar as músicas de um computador ao outro e guardar cópia ([privacidade](PRIVACIDADE.md)).
 - **Tema escuro ou claro**, telas maximizadas e projeção automática no 2º monitor.
-- **Funciona sem internet.** A internet só serve para buscar atualização.
+- **Funciona sem internet.** A internet só serve para o Google Drive, o plugin de IA e as atualizações.
 
 ## Instalar
 
-1. Baixe o `.zip` da [última versão](../../releases/latest).
-2. Descompacte numa pasta (ex.: `Documentos\PlaybackLyrics-programa`) e abra o `PlaybackLyrics.exe`.
+1. Baixe o `Instalar-PlaybackLyrics-….exe` da [última versão](../../releases/latest) e abra. Não precisa ser administrador.
+2. Se preferir sem instalar, baixe o `.zip`, descompacte numa pasta (ex.: `Documentos\PlaybackLyrics-programa`) e abra o `PlaybackLyrics.exe`.
    Não precisa instalar o .NET nem nada mais.
 3. Requisitos: Windows 10 (versão 2004 ou mais nova) ou Windows 11, de 64 bits.
 
 ## Atualizar
+
+Quando há versão nova, o programa mostra um aviso embaixo da Biblioteca. Nada é instalado sem o seu OK.
 
 No programa, abra **Configurações (Ctrl+,) → Sobre e atualização → Buscar atualização…**
 1. O programa consulta este repositório e mostra o que mudou.
