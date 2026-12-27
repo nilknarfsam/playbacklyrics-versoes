@@ -1,13 +1,13 @@
 # Política de privacidade do PlaybackLyrics
 
-Última atualização: 22 de dezembro de 2026
+Última atualização: 24 de dezembro de 2026
 
 O PlaybackLyrics é um aplicativo para Windows que projeta letras, imagens e vídeos em cultos.
 Não tem anúncios, não rastreia o uso e não tem servidor próprio.
 
 ## Google Drive (opcional)
 Se você ligar o app à sua conta do Google, ele usa o Drive só para guardar e sincronizar a sua biblioteca
-(músicas, letras, fundos e cultos) entre os seus computadores.
+(músicas, letras, fundos e cultos e, se você escolher, fundo musical, imagens e áudios) entre os seus computadores.
 
 - O app pede apenas a permissão `drive.file`: ver, criar, alterar e apagar **somente os arquivos que o próprio app criou
   ou que você abriu com ele**. Os outros arquivos do seu Drive ficam fora do alcance dele.
@@ -25,8 +25,8 @@ O app consulta o GitHub para saber se há versão nova. Como em qualquer acesso 
 do computador. Nenhum dado da sua biblioteca é enviado.
 
 ## Como desligar e apagar
-- Para tirar o acesso do app, use <https://myaccount.google.com/connections>.
-- Os arquivos que estão no seu Drive continuam lá até você apagar.
+- No app: Configurações, Google Drive, **Sair**. Para tirar o acesso do app também no Google, use <https://myaccount.google.com/connections>.
+- Os arquivos que estão no seu Drive continuam lá até você apagar, no próprio Google Drive ou, no caso das músicas, na tela **Meu Drive** do app.
 
 ## Contato
 Dúvidas: abra uma questão em <https://github.com/nilknarfsam/playbacklyrics-versoes/issues>.
